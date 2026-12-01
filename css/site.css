@@ -129,14 +129,16 @@ nav.main { display: flex; align-items: center; justify-content: space-between; h
 .pillars { padding: 44px 0 88px; }
 .pillars-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; }
 .pillar { background: var(--surface); padding: 32px; }
-.pillar .head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 12px; }
-.pillar .num { font-size: 14px; font-weight: 600; letter-spacing: 1px; color: var(--accent); }
-.pillar h3 { font-size: 24px; margin: 0; }
+/* one-line numbered heading: Home pillars and Practice principle cards */
+.pillar .head, .principle .head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 12px; }
+.pillar .num, .principle .num { font-size: 14px; font-weight: 600; letter-spacing: 1px; color: var(--accent); }
+.pillar h3, .principle h3 { margin: 0; }
+.pillar h3 { font-size: 24px; }
 .pillar p { font-size: 16px; color: var(--ink-2); line-height: 1.7; }
 
 /* enterprise impact */
 .impact { padding: 40px 0 0; }
-.impact-stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 36px; margin-top: 56px; }
+.impact-stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 36px; margin-top: 40px; }
 .stat .n { font-family: var(--ff-serif); font-size: clamp(24px, 3.3vw, 40px); font-weight: 600; line-height: 1; color: var(--accent); }
 .stat .l { font-size: 12px; font-weight: 500; letter-spacing: 1px; color: var(--ink-3); margin-top: 8px; text-transform: uppercase; }
 .impact-eyebrow { margin-bottom: 24px; }
@@ -234,6 +236,7 @@ footer.legal { padding: 28px 0; }
 .section-grid > .label-col h2 { font-size: 28px; line-height: 1.1; margin-top: 10px; position: sticky; top: 120px; }
 .prose { max-width: var(--readw); }
 .prose p { font-size: 16px; line-height: 1.7; color: var(--ink-2); }
+.prose strong { font-weight: 600; color: var(--ink); } /* one key phrase per long paragraph: semibold (a loaded weight), full ink */
 .prose p + p { margin-top: 20px; }
 .prose h3 { font-family: var(--ff-sans); font-size: 13px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--ink); margin: 36px 0 10px; }
 .prose h3:first-child { margin-top: 0; }
@@ -249,8 +252,6 @@ footer.legal { padding: 28px 0; }
 .figure-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 40px; }
 /* Large images sit in the reading column at the text's width, as on Practice: one size on every page. */
 .figure, .figure-pair { max-width: var(--readw); }
-.figure.full { max-width: none; }
-.figure.full .media { min-height: 460px; }
 .figure-pair .media { min-height: 280px; }
 .prose.story .figure { margin: 36px 0 40px; }
 
@@ -293,6 +294,7 @@ footer.legal { padding: 28px 0; }
 .entry .body p.kicker { font-family: var(--ff-sans); font-size: 16px; font-weight: 600; color: var(--ink); line-height: 1.5; margin-bottom: 10px; }
 .entry .body p { font-size: 16px; line-height: 1.7; color: var(--ink-2); }
 .entry .body .link-pill { margin-top: 22px; }
+.link-pill.ai-story { margin-top: 32px; } /* AI in the Work: link into the Workiva case study's AI chapter */
 .entry .media { min-height: 240px; }
 .entry.notable-entry { grid-template-columns: 221px 1fr; }
 .entry.notable-entry .notable-grid { margin-top: 32px; }
@@ -302,8 +304,7 @@ footer.legal { padding: 28px 0; }
 .toc a { min-height: 24px; display: inline-flex; align-items: center; }
 .principles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; margin: 32px 0; }
 .principle { background: var(--surface); padding: 32px; }
-.principle .num { font-size: 12px; font-weight: 600; letter-spacing: 1px; color: var(--accent); }
-.principle h3 { font-size: 24px; margin: 6px 0 10px; line-height: 1.1; }
+.principle h3 { font-size: 24px; line-height: 1.1; }
 .principle p { font-size: 16px; line-height: 1.7; color: var(--ink-2); }
 .fro { display: grid; gap: 28px; }
 .fro .part .k { font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--ink-3); margin-bottom: 8px; }
@@ -352,7 +353,7 @@ footer.legal { padding: 28px 0; }
   .section-grid > .label-col:empty { display: none; }
   .pull p, .spine-note, .prose p.spine-note { font-size: 24px; }
   .chapter-title h2 { font-size: 36px; }
-  .figure .media, .figure.full .media { min-height: 240px; }
+  .figure .media { min-height: 240px; }
   .figure-pair { grid-template-columns: 1fr; }
   .outcome-table .row { grid-template-columns: 1fr; gap: 6px; }
   .glance { grid-template-columns: 1fr; gap: 24px; }
@@ -412,8 +413,10 @@ html.has-scroll-smooth .section-grid > .label-col h2 { position: static; }
 /* small-caps labels that are real headings (keeps the outline valid) */
 h2.eyebrow { font-family: var(--ff-sans); font-size: 12px; font-weight: 600; line-height: 1.5; }
 
-/* Practice section numbers */
+/* Large serif numerals: Practice sections 01–06 and Work case studies 01–04 (same order as the Home cards) */
 .eyebrow.sec-num { font-size: 20px; letter-spacing: 1px; line-height: 1; color: var(--accent); }
+.label-col .eyebrow.sec-num, .entry .meta .sec-num { font-family: var(--ff-serif); font-size: 48px; font-weight: 600; line-height: 1; letter-spacing: 0.5px; text-transform: none; color: var(--ink); display: block; margin-top: -13px; } /* old-style figures, heading ink; pulled up so the digits' top meets the first line of the right column */
+.entry .meta .sec-num { margin-top: -15px; margin-bottom: 10px; } /* the entry kicker's tighter line height needs 2px more lift */
 
 
 /* Content subtitles: one style site-wide, matching the About story subheads
