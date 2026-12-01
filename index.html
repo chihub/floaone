@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Floa.one — Chih Hsiao, product and design leader with 25+ years building systems that connect organizations at scale. Site coming soon."
+      content="Floa.one — Chih Hsiao, design leader with 25+ years building systems that connect organizations at scale. Site coming soon."
     />
     <title>floa.one — Coming Soon</title>
     <link rel="canonical" href="https://floa.one/" />
@@ -13,10 +13,10 @@
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://floa.one/" />
     <meta property="og:title" content="floa.one — Coming Soon" />
-    <meta property="og:description" content="Chih Hsiao, product and design leader with 25+ years building systems that connect organizations at scale. Site coming soon." />
+    <meta property="og:description" content="Chih Hsiao, design leader with 25+ years building systems that connect organizations at scale. Site coming soon." />
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="floa.one — Coming Soon" />
-    <meta name="twitter:description" content="Chih Hsiao, product and design leader with 25+ years building systems that connect organizations at scale. Site coming soon." />
+    <meta name="twitter:description" content="Chih Hsiao, design leader with 25+ years building systems that connect organizations at scale. Site coming soon." />
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -42,7 +42,7 @@
         --surface: #f8f8f6;
         --border: #ddd9cf;
         --border-2: #b6b1a4;
-        --accent: #208a3d;
+        --accent: #2266c4;
         --header-bg: rgba(248,247,243,0.8);
         --media-border: rgba(182,177,164,0.3);
         --ff-serif: "Cormorant Garamond", Georgia, serif;
@@ -83,9 +83,10 @@
 
       header {
         border-bottom: 1px solid var(--border);
+        transition: border-color 0.3s ease;
       }
       nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
-      .wordmark { font-family: var(--ff-serif); font-size: 24px; font-weight: 600; letter-spacing: 0; color: var(--ink); }
+      .wordmark { font-family: var(--ff-serif); font-size: 24px; font-weight: 600; letter-spacing: 0; color: var(--ink); transition: color 0.3s ease; }
       .theme-toggle { display: inline-flex; align-items: center; justify-content: center; color: var(--ink-3); background: transparent; border: 0; padding: 4px; cursor: pointer; transition: color 0.15s; }
       .theme-toggle:hover { color: var(--ink); }
       .theme-toggle svg { display: block; }
@@ -102,11 +103,14 @@
       .hero .lede { font-size: 17px; line-height: 1.65; color: var(--ink-2); margin-bottom: 22px; }
       .hero .body p { font-size: 15px; line-height: 1.7; color: var(--ink-2); margin-bottom: 20px; }
       .hero .body p:last-child { margin-bottom: 0; }
-      .footnote { font-size: 12px; color: var(--ink-3); margin-top: 40px; }
-      .divider { width: 48px; height: 1px; background: var(--border-2); margin: 32px 0; }
+      .contact { display: flex; flex-wrap: wrap; gap: 12px 28px; margin-top: 36px; font-size: 14px; font-weight: 500; }
+      .contact a { line-height: 24px; color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; text-decoration-color: var(--ink-3); transition: color 0.15s, text-decoration-color 0.15s; }
+      .contact a:hover { color: var(--accent); text-decoration-color: var(--accent); }
+      .footnote { font-size: 12px; color: var(--ink-3); margin-top: 28px; }
+      .divider { width: 48px; height: 1px; background: var(--border-2); margin: 32px 0; transition: background-color 0.3s ease; }
 
       footer.legal { padding: 28px 0; }
-      .legal-row { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border); padding-top: 22px; font-size: 12px; color: var(--ink-3); }
+      .legal-row { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border); padding-top: 22px; font-size: 12px; color: var(--ink-3); transition: border-color 0.3s ease, color 0.3s ease; }
       .footer-toggle { display: inline-flex; align-items: center; color: var(--ink-3); background: transparent; border: 0; padding: 0; cursor: pointer; transition: color 0.15s; }
       .footer-toggle:hover { color: var(--ink); }
       .footer-toggle svg { display: block; }
@@ -122,7 +126,7 @@
     <header>
       <div class="wrap">
         <nav>
-          <a href="#" class="wordmark">floa.one</a>
+          <a href="/" class="wordmark">floa.one</a>
           <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light and dark mode">
             <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
             <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2"/></svg>
@@ -136,13 +140,15 @@
         <div class="hero-content">
           <div class="eyebrow">Coming Soon</div>
           <h1>The record is <em>still being written.</em></h1>
-          <p class="lede">I&rsquo;m a product and design leader with 25+ years of experience building products, teams, and design practices across global technology and enterprise software companies. My work spans financial reporting, business intelligence, productivity tools, cloud services, and e-commerce.</p>
+          <p class="lede">I&rsquo;m a design leader with 25+ years of experience building products, teams, and design practices across global technology and enterprise software companies. My work spans financial reporting, business intelligence, productivity tools, cloud services, and e-commerce.</p>
           <div class="divider"></div>
           <div class="body">
             <p>I&rsquo;m interested in the connections between three things that often live apart: the experiences people interact with, the design architecture and operations behind them, and the businesses they serve.</p>
-            <p>When these align, ambitious ideas can become products and capabilities that work at scale. I&rsquo;ve helped make that happen through 15+ zero-to-one launches, cloud and AI transformations, global expansion, acquisitions, and rebrands.</p>
+            <p>When these align, ambitious ideas can become products and capabilities that work at scale. I&rsquo;ve helped make that happen through 15+ zero-to-one launches, cloud and AI transformations, global expansion, acquisitions, and brand unification.</p>
+            <p>Today I lead design for AI that works alongside financial reports as they&rsquo;re built, in regulated, high-stakes enterprise software, so issues surface during the work, not after filing.</p>
             <p>Good design is less about polish than clarity. I believe in creating systems that help people focus, make better decisions, and stay connected.</p>
           </div>
+          <p class="contact"><a href="https://www.linkedin.com/in/chsiao" target="_blank" rel="noopener">Connect on LinkedIn &#8599;</a></p>
           <p class="footnote">This site is currently under development and is expected to launch in early 2027.</p>
         </div>
       </div>
