@@ -81,12 +81,11 @@ nav.main { display: flex; align-items: center; justify-content: space-between; h
 .nav-links a[aria-current] { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; } /* current section: underlined */
 .nav-links a:hover { color: var(--accent); }
 .nav-end { display: flex; align-items: center; gap: 16px; }
-.theme-toggle, .menu-toggle { display: inline-flex; align-items: center; justify-content: center; color: var(--ink-3); background: transparent; border: 0; padding: 4px; cursor: pointer; transition: color 0.2s ease; }
+.theme-toggle, .menu-toggle { display: inline-flex; align-items: center; justify-content: center; color: var(--ink-3); background: transparent; border: 0; cursor: pointer; transition: color 0.2s ease; }
 .theme-toggle:hover, .menu-toggle:hover { color: var(--accent); }
 .theme-toggle svg, .menu-toggle svg { display: block; }
-.nav-end .theme-toggle { padding: 5px; } /* still a 24px target */
-.nav-end .theme-toggle svg { width: 14px; height: 14px; } /* icon matches the nav text's cap height, so it sits on the same line */
-.menu-toggle { display: none; }
+.theme-toggle { padding: 5px; } /* header and footer: 14px icon centered in a 24px target */
+.menu-toggle { display: none; padding: 4px; }
 [data-theme="light"] .icon-sun { display: none; }
 [data-theme="dark"] .icon-moon { display: none; }
 
@@ -192,7 +191,7 @@ nav.main { display: flex; align-items: center; justify-content: space-between; h
 .work-card .co { font-size: 16px; font-weight: 600; letter-spacing: 1px; color: var(--accent); text-transform: uppercase; margin-bottom: 10px; }
 .work-card h3 { font-size: 28px; margin-bottom: 6px; line-height: 1.1; }
 .work-card .deck { font-size: 14px; color: var(--ink-2); margin-bottom: 22px; }
-.work-card .label { font-size: 12px; font-weight: 600; letter-spacing: 1px; color: var(--ink); text-transform: uppercase; margin-bottom: 8px; }
+.work-card .label { margin-bottom: 8px; } /* type set with the content subtitles at the end */
 .work-card p { font-size: 16px; color: var(--ink-2); line-height: 1.7; flex-grow: 1; }
 .work-card .link-pill { margin-top: 22px; }
 
@@ -213,9 +212,8 @@ nav.main { display: flex; align-items: center; justify-content: space-between; h
 footer.legal { padding: 28px 0; }
 .legal-row { display: flex; justify-content: space-between; align-items: center; gap: 16px; border-top: 1px solid var(--border); padding-top: 22px; font-size: 12px; color: var(--ink-3); }
 .legal-row .links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
-.legal-row .links a { transition: color 0.2s ease; }
+.legal-row .links a { line-height: 24px; transition: color 0.2s ease; } /* 24px target (WCAG 2.5.8) */
 .legal-row .links a:hover { color: var(--accent); }
-.legal-row .theme-toggle { padding: 0 0 0 4px; }
 
 /* ===== Inner pages ===== */
 /* Same top padding and title spacing as the Home hero, so titles never shift between pages */
@@ -262,7 +260,7 @@ footer.legal { padding: 28px 0; }
 
 .outcome-table { margin-top: 40px; border-top: 1px solid var(--border); max-width: 900px; }
 .outcome-table .row { display: grid; grid-template-columns: 220px 1fr; gap: 32px; padding: 20px 0; border-bottom: 1px solid var(--border); }
-.outcome-table dt { font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--ink); padding-top: 3px; }
+.outcome-table dt { padding-top: 3px; } /* type set with the content subtitles at the end */
 .outcome-table dd { font-size: 16px; line-height: 1.7; color: var(--ink-2); }
 /* case study "At a glance": the 30-second version under the standfirst */
 .glance { display: grid; grid-template-columns: 1fr 1.3fr; gap: 40px; margin-top: 36px; padding: 24px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
@@ -286,6 +284,7 @@ footer.legal { padding: 28px 0; }
 /* work landing */
 /* Same treatment as the case study pull quotes (.pull): green rule, 28px medium italic */
 .spine-note, .prose p.spine-note { max-width: var(--readw); padding: 4px 0 4px 28px; border-left: 2px solid var(--accent); font-family: var(--ff-serif); font-size: 28px; font-style: italic; font-weight: 500; line-height: 1.3; letter-spacing: -0.2px; color: var(--ink); }
+.prose p.spine-note { margin-top: 28px; }
 .entries { display: flex; flex-direction: column; }
 .entry { display: grid; grid-template-columns: 221px 1fr 33.6%; gap: 40px 56px; padding: 48px 0; border-top: 1px solid var(--border); align-items: start; }
 .entry .meta .co, .label-col.meta .co { font-family: var(--ff-serif); font-size: 28px; font-weight: 600; color: var(--ink); line-height: 1.1; }
@@ -413,15 +412,8 @@ html.has-scroll-smooth .section-grid > .label-col h2 { position: static; }
 /* small-caps labels that are real headings (keeps the outline valid) */
 h2.eyebrow { font-family: var(--ff-sans); font-size: 12px; font-weight: 600; line-height: 1.5; }
 
-/* minimum 24px tap targets (WCAG 2.2, 2.5.8) for standalone small links and the footer toggle */
-.back-link, .legal .links a { min-height: 24px; }
-.legal .links a { display: inline-flex; align-items: center; }
-.legal .theme-toggle { min-width: 24px; min-height: 24px; }
-
 /* Practice section numbers */
 .eyebrow.sec-num { font-size: 20px; letter-spacing: 1px; line-height: 1; color: var(--accent); }
-
-.prose p.spine-note { margin-top: 28px; }
 
 
 /* Content subtitles: one style site-wide, matching the About story subheads
