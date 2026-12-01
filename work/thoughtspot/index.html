@@ -48,14 +48,21 @@
       <section class="page-head">
         <div class="wrap">
           <div class="inner">
-            <a href="/work/" class="back-link"><span aria-hidden="true">&#8592;</span> Back to Work</a>
-            <div class="eyebrow">ThoughtSpot · Director of Platform Design · 2020 — 2022</div>
-            <h1>A system built to outlast the person who built it.</h1>
+            <nav class="case-nav" aria-label="Case study pages">
+              <a href="/work/" class="back-link"><span aria-hidden="true">&#8592;</span> Back to Work</a>
+              <div class="case-step">
+                <a href="/work/workiva/" class="next-link"><span aria-hidden="true">&#8592;</span> Previous: <span class="company">Workiva</span></a>
+                <span class="sep" aria-hidden="true">|</span>
+                <a href="/work/yahoo/" class="next-link">Next: <span class="company">Yahoo!</span> <span aria-hidden="true">&#8594;</span></a>
+              </div>
+            </nav>
+            <div class="eyebrow">Case study</div>
+            <h1><span class="company">ThoughtSpot</span> <span class="sep" aria-hidden="true">|</span> A system built to outlast the person who built it.</h1>
             <p class="standfirst">A globally distributed product organization with no shared design language, building the same things twice. The teams could design; nothing connected their decisions. Rather than police it, I led a platform design function that teams chose to use: a component library, a design-to-code toolchain, and a governance model that earned its authority by being useful first.</p>
             <aside class="glance" aria-label="At a glance">
               <dl class="glance-facts">
                 <div><dt>Role</dt><dd>Director of Platform Design, 2020 to 2022</dd></div>
-                <div><dt>Scope</dt><dd>A globally distributed product organization with no shared design language</dd></div>
+                <div><dt>Scope</dt><dd>A globally distributed product organization serving 1,000+ enterprise customers, with no shared design language</dd></div>
                 <div><dt>Team</dt><dd>A five-person platform team of designers, UI engineers, and a UX writer</dd></div>
               </dl>
               <ul class="glance-outcomes">
@@ -70,7 +77,7 @@
 
       <div class="chapter-title">
         <div class="wrap">
-          <span class="eyebrow">The case study</span>
+          <span class="eyebrow">The story</span>
           <h2>Building the connective tissue</h2>
         </div>
       </div>
@@ -82,7 +89,7 @@
             <div class="prose">
               <p>The same patterns got rebuilt in more than one place, and no two versions behaved alike. That was the visible symptom. Underneath it, every feature team designed its own surface on its own logic, with nothing connecting those decisions. Patterns duplicated across the product. Specs drifted, so components meant to match shipped inconsistent. And the real cost landed on the people doing the work: designers spent their days reconciling which version was right instead of making anything new. There was no platform design function. There was no one whose job was the system.</p>
             </div>
-            <div class="figure"><div class="media" data-image="slide-19-three-problems"><span class="ph">Image</span></div></div>
+            <div class="figure"><div class="media" data-image="slide-19-three-problems"><span class="ph">The problem &middot; Every team building its own version of the same component, with the three failure modes.</span></div></div>
             <blockquote class="pull"><p>The product was fragmenting faster than any single team could fix it, because no single team owned the connections between them.</p></blockquote>
           </div>
         </div>
@@ -93,11 +100,11 @@
           <div class="label-col"><h2>The response</h2></div>
           <div>
             <div class="prose">
-              <p>It started with a vision deck. That deck supported three product launches in 2021, and out of it came a design systems roadmap that the product teams across the organization actually followed. The order matters: the function earned a mandate by being useful on real launches first, then turned that credibility into a system everyone built from. The platform design team was positioned as a service to Product and Engineering, not a gatekeeper over them. That stance decided every structural choice that followed. From there the work moved along one connected pipeline, from a systems vision deck through architectural UI standards, into a functional component library, into developer tools and design QA, and out to delivery, mapped the whole way against the product development cycle. The first act was analyzing the patterns already repeating across the product, stepping back from individual features to ask what the product was doing across all of them, then abstracting the answer into reusable interaction models. Finding the pattern is an organizational act, not a design act. It required access to every team's work and the trust of every team's designer.</p>
+              <p>It started with a vision deck. That deck supported three product launches in 2021, including AI-powered natural-language search, and out of it came a design systems roadmap that the product teams across the organization actually followed. The order matters: the function earned a mandate by being useful on real launches first, then turned that credibility into a system everyone built from. The platform design team was positioned as a service to Product and Engineering, not a gatekeeper over them. That stance decided every structural choice that followed. From there the work moved along one connected pipeline, from a systems vision deck through architectural UI standards, into a functional component library, into developer tools and design QA, and out to delivery, mapped the whole way against the product development cycle. The first act was analyzing the patterns already repeating across the product, stepping back from individual features to ask what the product was doing across all of them, then abstracting the answer into reusable interaction models. Finding the pattern is an organizational act, not a design act. It required access to every team's work and the trust of every team's designer.</p>
             </div>
             <div class="figure-pair">
-              <div class="media" data-image="slide-20-standards-pipeline"><span class="ph">Image</span></div>
-              <div class="media" data-image="slide-21-pattern-analysis"><span class="ph">Image</span></div>
+              <div class="media" data-image="slide-20-standards-pipeline"><span class="ph">The response &middot; Standards pipeline mapped to the product cycle.</span></div>
+              <div class="media" data-image="slide-21-pattern-analysis"><span class="ph">The response &middot; Pattern analysis: feature screens consolidated into shared patterns.</span></div>
             </div>
           </div>
         </div>
@@ -111,8 +118,8 @@
               <p>A shared foundation across the breadth of the product: architecture, navigation, color, typography, user input, data viewer, and help system, consolidated into one component library where there had been none. Then the half of the system most design systems skip. A Figma library that only designers use is not a design system. It is a design archive. So the build extended into engineering's own workflow: a component library in Storybook, CSS handoff, design tokens, Storybook control knobs, interactive prototypes, and shared grid systems. Those are engineering tools. Building them was a decision to meet engineering where they work rather than ask them to adapt to a designer's process. Around the artifacts came the documentation portal, the single place a feature team could go to understand a pattern without asking a designer first: functional models, workflow patterns, component types, interaction behaviors, usage guidelines, specifications, and a decision matrix for when to reach for what.</p>
             </div>
             <div class="figure-pair">
-              <div class="media" data-image="slide-23-design-to-code"><span class="ph">Image</span></div>
-              <div class="media" data-image="slide-22-component-coverage"><span class="ph">Image</span></div>
+              <div class="media" data-image="slide-23-design-to-code"><span class="ph">What the team built &middot; Design-to-code tools: tokens, CSS handoff, Storybook knobs, grids.</span></div>
+              <div class="media" data-image="slide-22-component-coverage"><span class="ph">What the team built &middot; Component library coverage pages.</span></div>
             </div>
           </div>
         </div>
@@ -125,14 +132,17 @@
             <div class="prose">
               <p>A connective-tissue team: a small, specialist platform group, roughly five people across designers, UI engineers, and a UX writer, embedded in a distributed organization and sitting at the intersection of Product, Engineering, and Design. It owned four core activities: the systems design roadmap, the systems documentation, the designer and developer tools, and the cross-team relationships. And it provided something different to each function it touched. Product got feature UX analysis, design systems showcases, and alignment. Engineering got prototypes, CSS handoff, design tokens, configuration specs, and debugging support. Design got feature UX review, handoff QA, pattern analysis, and a path for new component requests. The scoping was the design. A team like this that tries to do every team's design work stops connecting and starts competing. Keeping a five-person team to its defined interfaces is what let it serve a whole distributed org without being absorbed into any one part of it.</p>
             </div>
-            <div class="figure"><div class="media" data-image="slide-18-platform-team-triangle"><span class="ph">Image</span></div></div>
+            <div class="figure"><div class="media" data-image="slide-18-platform-team-triangle"><span class="ph">How the team worked &middot; The platform design team between Product, Engineering and Design.</span></div></div>
           </div>
         </div>
       </section>
 
       <section class="section">
-        <div class="wrap">
-          <div class="figure wide top"><div class="media" data-image="slide-25-outcome-metrics"><span class="ph">Image</span></div></div>
+        <div class="wrap section-grid">
+          <div class="label-col"></div>
+          <div class="figure top">
+            <div class="media" data-image="slide-25-outcome-metrics"><span class="ph">The outcome &middot; 12K, 140+, 8+: adoption, not availability.<b>Slideshow, 4 frames: the numbers &middot; Figma library &middot; developer portal &middot; documentation site</b></span></div>
+          </div>
         </div>
         <div class="wrap section-grid after-figure">
           <div class="label-col"><h2>The outcome</h2></div>
@@ -147,7 +157,7 @@
               <div class="row"><dt>Governance</dt><dd>Six mechanisms run on usefulness, not authority: cross-product analysis, quarterly roadmap, show and tell, documentation releases, office hours, newsletter</dd></div>
               <div class="row"><dt>Durability</dt><dd>A platform design function and operating model that the organization kept using after I left</dd></div>
             </dl>
-            <div class="figure"><div class="media" data-image="slide-26-governance-mechanisms"><span class="ph">Image</span></div></div>
+            <div class="figure"><div class="media" data-image="slide-26-governance-mechanisms"><span class="ph">Governance &middot; Recurring mechanisms that run on usefulness, shown as a rhythm.</span></div></div>
           </div>
         </div>
       </section>

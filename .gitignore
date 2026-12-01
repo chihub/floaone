@@ -4,3 +4,9 @@ CLAUDE.md
 # Old reference pages, kept locally only (never published)
 index_pre.html
 index_temp.html
+
+# Full-page renders for Photoshop mockups (local only)
+_renders/
+
+# Source material for mockups (may include NDA-sensitive product screenshots; never publish)
+_resources/

@@ -46,7 +46,8 @@
   --media-border: rgba(52,74,104,0.3);
 }
 * { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; -webkit-font-smoothing: antialiased; } /* anchors land below the sticky header */
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body {
   font-family: var(--ff-sans);
   font-size: 14px;
@@ -60,7 +61,8 @@ body {
 .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 40px; }
 h1, h2, h3 { font-family: var(--ff-serif); font-weight: 600; color: var(--ink); letter-spacing: -0.2px; }
 a { color: inherit; text-decoration: none; }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+.btn:focus-visible, .link-pill:focus-visible { border-radius: 8px; } /* buttons keep their own 8px corners */
 [tabindex="-1"]:focus { outline: none; }
 .skip { position: absolute; left: -9999px; top: 8px; z-index: 20; background: var(--ink); color: var(--ground); padding: 8px 14px; border-radius: 8px; }
 .skip:focus { left: 16px; }
@@ -98,7 +100,9 @@ nav.main { display: flex; align-items: center; justify-content: space-between; h
 .link-pill:hover { color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
 .media { border-radius: 16px; background: transparent; border: 1px dashed var(--media-border); display: flex; align-items: center; justify-content: center; min-height: 280px; overflow: hidden; }
 .media img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.ph { font-size: 12px; font-weight: 500; letter-spacing: 1px; color: var(--ink-3); text-transform: uppercase; }
+/* Placeholder note: says what image belongs in the slot. A <b> line marks a planned slideshow and its frames. */
+.ph { display: block; max-width: 38ch; padding: 16px 20px; text-align: center; font-size: 12px; font-weight: 400; line-height: 1.5; letter-spacing: 0.2px; color: var(--ink-3); }
+.ph b { display: block; margin-top: 10px; font-weight: 600; color: var(--ink-2); }
 
 /* hero */
 .hero { padding: 64px 0 0; }
@@ -107,13 +111,15 @@ nav.main { display: flex; align-items: center; justify-content: space-between; h
 .hero h1 em, .page-head h1 em { font-style: italic; color: var(--accent); font-weight: 400; }
 .hero .lede { font-size: 18px; line-height: 1.7; color: var(--ink-2); margin-bottom: 30px; }
 .hero-cta { display: flex; gap: 14px; flex-wrap: wrap; }
+.page-head .standfirst + .hero-cta { margin-top: 28px; } /* 404 page action */
 .hero-media { min-height: 420px; }
 
 /* company spine */
 .spine { border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); margin-top: 64px; padding: 28px 0; display: flex; justify-content: center; align-items: baseline; flex-wrap: wrap; gap: 8px 22px; }
 .spine-label { font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--ink-3); }
-.spine-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; font-size: 14px; font-weight: 500; letter-spacing: 0.2px; color: var(--ink); }
-.spine-list li + li::before { content: "\00B7"; margin: 0 12px; color: var(--ink-3); }
+/* Company names in the headline serif, like the case study titles and timeline names: a roster, not a logo strip. */
+.spine-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; font-family: var(--ff-serif); font-size: 18px; font-weight: 500; letter-spacing: -0.2px; line-height: 1.3; color: var(--ink); }
+.spine-list li + li::before { content: "\00B7"; margin: 0 14px; color: var(--ink-3); }
 
 /* pillars */
 .pillars { padding: 44px 0 88px; }
@@ -148,7 +154,7 @@ nav.main { display: flex; align-items: center; justify-content: space-between; h
 .tl-station .co { font-family: var(--ff-serif); font-size: 20px; font-weight: 600; color: var(--ink); line-height: 1.1; margin: 3px 0 4px; }
 .tl-station .meta { font-size: 12px; color: var(--ink-3); line-height: 1.5; }
 .tl-station .dot { position: absolute; left: 0; bottom: 0; width: 11px; height: 11px; border-radius: 50%; background: var(--ground); border: 1.5px solid var(--border-2); box-shadow: 0 0 0 3px var(--ground); z-index: 2; }
-.tl-station.now .yr, .tl-station.now .meta { color: var(--accent); }
+.tl-station.now .meta { font-weight: 600; } /* current role: bold, not blue; the blue dot marks it */
 .tl-station.now .dot { background: var(--accent); border-color: var(--accent); }
 .tl-v { display: none; max-width: 560px; }
 .tl-v ul { list-style: none; position: relative; margin-left: 8px; padding: 0; }
@@ -160,7 +166,7 @@ nav.main { display: flex; align-items: center; justify-content: space-between; h
 .tl-v .yr { font-size: 12px; font-weight: 600; letter-spacing: 1px; color: var(--ink-3); }
 .tl-v .co { font-family: var(--ff-serif); font-size: 24px; font-weight: 600; color: var(--ink); line-height: 1.1; margin: 1px 0 2px; }
 .tl-v .meta { font-size: 12px; color: var(--ink-3); }
-.tl-v li.now .meta { color: var(--accent); }
+.tl-v li.now .meta { font-weight: 600; }
 @media (max-width: 720px) {
   .tl-h { display: none; }
   .tl-v { display: block; }
@@ -209,8 +215,11 @@ footer.legal { padding: 28px 0; }
 /* ===== Inner pages ===== */
 /* Same top padding and title spacing as the Home hero, so titles never shift between pages */
 .page-head { padding: 64px 0 56px; }
-.page-head .inner { max-width: 860px; }
-.page-head h1 { font-size: 54px; line-height: 1.1; margin: 22px 0 28px; }
+/* The page head spans the full content width so the metrics panel can run edge to edge (1200px);
+   the title (860px) and intro (720px) keep their own measures. */
+.page-head h1 { font-size: 54px; line-height: 1.1; margin: 22px 0 28px; max-width: 860px; }
+.page-head h1 .company { color: var(--accent); } /* case study titles lead with the company name */
+.page-head h1 .sep { color: var(--ink-3); font-weight: 400; margin: 0 0.12em; }
 .page-head .standfirst { font-size: 18px; line-height: 1.7; color: var(--ink-2); max-width: var(--readw); }
 .page-head .standfirst + .standfirst { margin-top: 18px; }
 
@@ -225,7 +234,6 @@ footer.legal { padding: 28px 0; }
 .prose p + p { margin-top: 20px; }
 .prose h3 { font-family: var(--ff-sans); font-size: 13px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--ink); margin: 36px 0 10px; }
 .prose h3:first-child { margin-top: 0; }
-.prose strong.run-in { color: var(--ink); font-weight: 600; }
 .prose .closing { font-family: var(--ff-serif); font-size: 28px; font-style: italic; font-weight: 500; letter-spacing: -0.2px; color: var(--ink); line-height: 1.3; margin-top: 32px; }
 
 .pull { margin: 40px 0; padding: 4px 0 4px 28px; border-left: 2px solid var(--accent); max-width: var(--readw); }
@@ -235,11 +243,15 @@ footer.legal { padding: 28px 0; }
 .figure.top { margin-top: 0; }
 .after-figure { margin-top: 48px; }
 .figure .media { min-height: 360px; }
-.figure.wide .media { min-height: 460px; }
 .figure-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 40px; }
+/* Large images sit in the reading column at the text's width, as on Practice: one size on every page. */
+.figure, .figure-pair { max-width: var(--readw); }
+.figure.full { max-width: none; }
+.figure.full .media { min-height: 460px; }
 .figure-pair .media { min-height: 280px; }
+.prose.story .figure { margin: 36px 0 40px; }
 
-.chapter-title { padding: 88px 0 8px; }
+.chapter-title { padding: 40px 0 8px; }
 .chapter-title .eyebrow { display: block; margin-bottom: 10px; }
 .chapter-title h2 { font-size: 40px; line-height: 1.3; max-width: 860px; }
 
@@ -248,7 +260,7 @@ footer.legal { padding: 28px 0; }
 .outcome-table dt { font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--ink); padding-top: 3px; }
 .outcome-table dd { font-size: 16px; line-height: 1.7; color: var(--ink-2); }
 /* case study "At a glance": the 30-second version under the standfirst */
-.glance { display: grid; grid-template-columns: 1fr 1.3fr; gap: 40px; margin-top: 36px; padding: 24px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); max-width: 900px; }
+.glance { display: grid; grid-template-columns: 1fr 1.3fr; gap: 40px; margin-top: 36px; padding: 24px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
 .glance-facts { margin: 0; }
 .glance-facts div { display: grid; grid-template-columns: 64px 1fr; gap: 12px; padding: 4px 0; }
 .glance-facts dt { font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--ink-3); padding-top: 3px; }
@@ -330,9 +342,10 @@ footer.legal { padding: 28px 0; }
   .section { padding: 44px 0; }
   .section-grid, .section-grid.label-narrow { grid-template-columns: 1fr; gap: 20px; }
   .section-grid > .label-col .eyebrow, .section-grid > .label-col h2 { position: static; }
+  .section-grid > .label-col:empty { display: none; }
   .pull p, .spine-note, .prose p.spine-note { font-size: 24px; }
   .chapter-title h2 { font-size: 36px; }
-  .figure .media, .figure.wide .media { min-height: 240px; }
+  .figure .media, .figure.full .media { min-height: 240px; }
   .figure-pair { grid-template-columns: 1fr; }
   .outcome-table .row { grid-template-columns: 1fr; gap: 6px; }
   .glance { grid-template-columns: 1fr; gap: 24px; }
@@ -341,6 +354,9 @@ footer.legal { padding: 28px 0; }
   .legal-row { flex-direction: column; align-items: flex-start; }
 }
 @media (max-width: 480px) {
+  .case-nav { flex-wrap: wrap; row-gap: 8px; }
+  .case-step { width: 100%; justify-content: space-between; }
+  .case-step .sep { display: none; }
   .glance-outcomes { grid-template-columns: 1fr; gap: 16px; }
   .impact-stats { grid-template-columns: repeat(2, 1fr); }
   .hero h1, .page-head h1 { font-size: 36px; }
@@ -371,6 +387,13 @@ html.has-scroll-smooth .section-grid > .label-col h2 { position: static; }
 /* case study back link */
 /* One line of text, so a single underline runs under the arrow and the words */
 .back-link { display: inline-block; line-height: 24px; margin-bottom: 28px; }
+/* Case study head: back to Work on the left, previous and next on the right, aligned with the metrics panel edge. */
+.case-nav { display: flex; justify-content: space-between; align-items: center; column-gap: 24px; margin-bottom: 28px; }
+.case-nav .back-link { margin-bottom: 0; }
+.case-step { display: flex; align-items: center; gap: 12px; }
+.case-step .next-link { display: inline-block; line-height: 24px; min-height: 24px; white-space: nowrap; }
+.case-step .company { color: var(--accent); }
+.case-step .sep { font-size: 13px; color: var(--ink-3); }
 
 /* Practice: small link under each section heading to the next section */
 .section-grid > .label-col .next-link { display: inline-flex; align-items: center; min-height: 24px; margin-top: 14px; }
@@ -381,7 +404,6 @@ html.has-scroll-smooth .section-grid > .label-col h2 { position: static; }
 
 /* small-caps labels that are real headings (keeps the outline valid) */
 h2.eyebrow { font-family: var(--ff-sans); font-size: 12px; font-weight: 600; line-height: 1.5; }
-.section-grid > .label-col h2.eyebrow { font-size: 12px; margin-top: 0; top: 96px; line-height: 1.5; }
 
 /* minimum 24px tap targets (WCAG 2.2, 2.5.8) for standalone small links and the footer toggle */
 .back-link, .legal .links a { min-height: 24px; }
