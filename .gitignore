@@ -1,9 +1,8 @@
 skills/
 CLAUDE.md
 
-# Old reference pages, kept locally only (never published)
-index_pre.html
-index_temp.html
+# Old reference pages (index_pre, index_temp), kept locally only (never published)
+_archive/
 
 # Full-page renders for Photoshop mockups (local only)
 _renders/

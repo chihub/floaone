@@ -117,13 +117,13 @@ nav.main { display: flex; align-items: center; justify-content: space-between; h
 
 /* company spine */
 .spine { border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); margin-top: 64px; padding: 30px 0; display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 12px 36px; }
-.spine-label { font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--ink-3); }
+.spine-label { font-size: 11px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--ink-3); }
 /* Company names in the headline serif with the start year beneath, divided by hairlines: a roster, not a logo strip. */
 .spine-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; }
 .spine-list li { padding: 0 28px; border-left: 1px solid var(--border); }
 .spine-list li:first-child { border-left: 0; padding-left: 0; }
-.spine-list .n { display: block; font-size: 16px; font-weight: 500; letter-spacing: 0; line-height: 1.25; color: var(--ink); }
-.spine-list .y { display: block; margin-top: 4px; font-size: 11px; letter-spacing: 1.5px; color: var(--ink-3); }
+.spine-list .n { display: block; font-size: 14px; font-weight: 700; letter-spacing: 0; line-height: 1.25; color: var(--ink); }
+.spine-list .y { display: block; margin-top: 4px; font-size: 10px; letter-spacing: 1.5px; color: var(--ink-3); }
 
 /* pillars */
 .pillars { padding: 44px 0 88px; }
@@ -263,6 +263,10 @@ footer.legal { padding: 28px 0; }
 .outcome-table .row { display: grid; grid-template-columns: 220px 1fr; gap: 32px; padding: 20px 0; border-bottom: 1px solid var(--border); }
 .outcome-table dt { padding-top: 3px; } /* type set with the content subtitles at the end */
 .outcome-table dd { font-size: 16px; line-height: 1.7; color: var(--ink-2); }
+.outcome-table.no-end-rule .row:last-child { border-bottom: 0; }
+/* inline text links (About intro, Writing row): quiet underline, accent on hover */
+.prose p a, .outcome-table dd a { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: var(--border-2); text-underline-offset: 3px; transition: color 0.2s ease, text-decoration-color 0.2s ease; }
+.prose p a:hover, .outcome-table dd a:hover { color: var(--accent); text-decoration-color: var(--accent); }
 /* case study "At a glance": the 30-second version under the standfirst */
 .glance { display: grid; grid-template-columns: 1fr 1.3fr; gap: 40px; margin-top: 36px; padding: 24px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
 .glance-facts { margin: 0; }
@@ -286,6 +290,15 @@ footer.legal { padding: 28px 0; }
 /* Same treatment as the case study pull quotes (.pull): green rule, 28px medium italic */
 .spine-note, .prose p.spine-note { max-width: var(--readw); padding: 4px 0 4px 28px; border-left: 2px solid var(--accent); font-family: var(--ff-serif); font-size: 28px; font-style: italic; font-weight: 500; line-height: 1.3; letter-spacing: -0.2px; color: var(--ink); }
 .prose p.spine-note { margin-top: 28px; }
+.page-head .spine-note { margin-top: 32px; }
+/* outside voice: recommendation quotes, a quieter echo of the pull quote style */
+.quotes { list-style: none; margin: 28px 0 0; padding: 0; max-width: var(--readw); }
+.quotes li { padding: 28px 0; border-top: 1px solid var(--border); }
+.quotes li:last-child { padding-bottom: 0; }
+.quotes figure { margin: 0; }
+.quotes blockquote { margin: 0; font-family: var(--ff-serif); font-size: 22px; font-style: italic; font-weight: 500; line-height: 1.3; letter-spacing: -0.2px; color: var(--ink); }
+.quotes figcaption { margin-top: 12px; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--ink-3); }
+.quotes figcaption b { font-weight: 600; color: var(--ink-2); }
 .entries { display: flex; flex-direction: column; }
 .entry { display: grid; grid-template-columns: 221px 1fr 33.6%; gap: 40px 56px; padding: 48px 0; border-top: 1px solid var(--border); align-items: start; }
 .entry .meta .co, .label-col.meta .co { font-family: var(--ff-serif); font-size: 28px; font-weight: 600; color: var(--ink); line-height: 1.1; }
@@ -352,6 +365,7 @@ footer.legal { padding: 28px 0; }
   .section-grid > .label-col .eyebrow, .section-grid > .label-col h2 { position: static; }
   .section-grid > .label-col:empty { display: none; }
   .pull p, .spine-note, .prose p.spine-note { font-size: 24px; }
+  .quotes blockquote { font-size: 20px; }
   .chapter-title h2 { font-size: 36px; }
   .figure .media { min-height: 240px; }
   .figure-pair { grid-template-columns: 1fr; }
