@@ -189,7 +189,7 @@ h2.eyebrow { font-family: var(--ff-sans); line-height: 1.5; }
 /* Home hero and inner pages share one title size and position, so titles never shift between pages */
 .hero { padding-top: 64px; }
 .page-head { padding: 64px 0 56px; }
-.hero h1, .page-head h1 { font-size: 54px; line-height: 1.1; margin: 22px 0 28px; }
+.hero h1, .page-head h1 { font-size: 52px; line-height: 1.1; margin: 22px 0 28px; }
 .page-head h1 { max-width: 860px; }
 .hero h1 em, .page-head h1 em, .contact-cta h2 em { font-style: italic; font-weight: 400; color: var(--accent); }
 .hero-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
