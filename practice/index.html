@@ -3,8 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <title>Practice | floa.one</title>
-    <meta name="description" content="How the work gets made. Six practices built over 25+ years of leading design teams: principles, systems thinking, design-to-code, team operations, governance, and delivery." />
+    <meta name="description" content="How the work gets made. Five practices from 25+ years of leading design teams: principles, systems thinking, design-to-code, team operations, and delivery." />
     <link rel="canonical" href="https://floa.one/practice/" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://floa.one/practice/" />
@@ -14,7 +15,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css" integrity="sha384-8DE/Lk4d6Oc/WO04f3lv9vQCSrM28sDYyEmrs9hx4+b+oOrgm4txW7cOxPWlTHEd" crossorigin="anonymous" />
     <link rel="stylesheet" href="/css/site.css" />
     <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
   </head>
@@ -50,13 +51,12 @@
           <div>
             <div class="eyebrow">Practice</div>
             <h1>How the work <em>gets made.</em></h1>
-            <p class="standfirst">Six parts, built over 25+ years of leading teams through real complexity, each one an answer to a specific way that design work breaks at scale. Every practice here started as a failure I watched happen and then built a response to, so it would not happen again. They are in order on purpose. Each one answers the question the last one leaves open, working out from the single design decision to how the whole system ships.</p>
+            <p class="standfirst">Five practices, each built in response to a failure I watched happen. They run in order on purpose: each answers the question the last one leaves open, from a single design decision to how the whole system ships.</p>
             <nav class="toc" aria-label="On this page">
               <a href="#principles">Principles</a>
               <a href="#systems-thinking">Systems Thinking</a>
               <a href="#design-to-code">Design-to-Code</a>
               <a href="#team-operations">Team Operations</a>
-              <a href="#design-governance">Design Governance</a>
               <a href="#delivery-framework">Delivery Framework</a>
             </nav>
           </div>
@@ -73,10 +73,10 @@
               <div class="principle"><div class="head"><span class="num">02</span><h3>Solve problems with a system</h3></div><p>The one-off fix that works once and scales to nothing. A solution that lives in a single screen has to be re-solved on the next screen, and the one after that. Build the system, and the answer carries across everything downstream of it.</p></div>
               <div class="principle"><div class="head"><span class="num">03</span><h3>Focus on value over activities</h3></div><p>Mistaking motion for progress. Teams stay busy, ship steadily, and produce output that no one can connect to an outcome. The question that cuts through it is simple: what changed because we did this?</p></div>
               <div class="principle"><div class="head"><span class="num">04</span><h3>Uncover operational blind spots</h3></div><p>Designing for the visible problem while the real one compounds out of sight. The loudest issue is rarely the most expensive one. The work is to find what no one is looking at, because that is usually where the cost is accumulating.</p></div>
-              <div class="principle"><div class="head"><span class="num">05</span><h3>Create a purpose</h3></div><p>A team that executes without knowing why. People do their best work when the work means something, and a leader's job is to make the reason legible. Clear the path, protect the autonomy, hold the bar, and grow people until they don't need me.</p></div>
-              <div class="principle"><div class="head"><span class="num">06</span><h3>Decide what belongs</h3></div><p>A product that keeps growing and gets harder to use. Every feature, option, and screen that gets added is one more thing people have to understand, and generating options has never been easier. The harder work is judgment: deciding what belongs, cutting what does not, and leaving room for others to step in.</p></div>
+              <div class="principle"><div class="head"><span class="num">05</span><h3>Create a purpose</h3></div><p>A team that executes without knowing why. People do their best work when the work means something, and a leader's job is to make the reason legible.</p></div>
+              <div class="principle"><div class="head"><span class="num">06</span><h3>Decide what belongs</h3></div><p>A product that keeps growing and gets harder to use. Every feature, option, and screen that gets added is one more thing people have to understand, and generating options has never been easier. The harder work is judgment: deciding what belongs, cutting what does not, and leaving room for others to step in.</p><p class="principle-note">I wrote more about this in <a href="https://medium.com/@cihsiao/when-the-surface-is-free-22cf41e840e0" target="_blank" rel="noopener">&ldquo;When the Surface Is Free&rdquo; &#8599;</a></p></div>
             </div>
-            <div class="prose"><p>These are the operating instructions I have arrived at. The five sections that follow apply them to the product, to engineering, to the team, to governance, and to the way the whole thing ships, and each one is, underneath, a decision about what belongs.</p></div>
+            <div class="prose"><p>These are the operating instructions. The four sections that follow apply them to the product, to engineering, to the team, and to how the work ships. Each one is, underneath, a decision about what belongs.</p></div>
           </div>
         </div>
       </section>
@@ -85,10 +85,10 @@
         <div class="wrap section-grid">
           <div class="label-col"><span class="eyebrow sec-num">02</span><h2>Systems Thinking</h2><a class="next-link" href="#design-to-code">Next: Design-to-Code &darr;</a></div>
           <div class="prose fro">
-            <div class="part"><h3 class="k">The failure</h3><p>A product that fragments faster than any single team can fix it. In a distributed organization, fragmentation rarely means teams are designing badly. It means nothing is connecting their decisions. Feature teams each define their own use cases, patterns drift apart, handoffs break, and inconsistency accumulates faster than anyone can clean it up.</p></div>
-            <div class="part"><h3 class="k">The response</h3><p>Step back from individual features and ask what the product is doing across all of them. At ThoughtSpot, that meant finding the repeating patterns, abstracting them into reusable interaction models, and embedding them into a pipeline that ran from systems vision through to shipped product. At Apple / Claris the same instinct ran one level higher: a four-stage research study became a journey map, and the journey map resolved into a north star across six capability areas that decided what the platform was for before product decided what each piece would do. One reads the patterns inside a product; the other defines the shape the whole product line is built toward. The reflex is to fix the surfaces. The actual work is to design the connections between them.</p></div>
+            <div class="part"><h3 class="k">The failure</h3><p>A product that fragments faster than any team can fix it. Teams are rarely designing badly. Nothing connects their decisions, so patterns drift, handoffs break, and inconsistency piles up faster than anyone can clean it up.</p></div>
+            <div class="part"><h3 class="k">The response</h3><p>Step back from features and ask what the product does across all of them. At ThoughtSpot, that meant abstracting repeating patterns into reusable interaction models and building them into a pipeline from systems vision to shipped product. The reflex is to fix the surfaces. The work is to design the connections between them.</p></div>
             <div class="figure"><div class="media" data-image="slide-20-standards-pipeline"><span class="ph">Systems thinking &middot; Fragmentation turned into one pipeline: standards mapped to the product cycle.</span></div></div>
-            <div class="part outcome"><h3 class="k">The outcome</h3><p>Patterns shared instead of rebuilt, and a product that holds together as it grows. Seeing across a whole product line takes access to every team's work, the trust of every team's designer, and the standing to say this one should be shared. That is the line between a design leader and a designer.</p></div>
+            <div class="part outcome"><h3 class="k">The outcome</h3><p>Patterns shared, not rebuilt, and a product that holds together as it grows. Seeing across a product line takes access to every team's work and the standing to say this one should be shared. That is the line between a design leader and a designer.</p></div>
           </div>
         </div>
       </section>
@@ -97,46 +97,34 @@
         <div class="wrap section-grid">
           <div class="label-col"><span class="eyebrow sec-num">03</span><h2>Design-to-Code</h2><a class="next-link" href="#team-operations">Next: Team Operations &darr;</a></div>
           <div class="prose fro">
-            <div class="part"><h3 class="k">The failure</h3><p>A design system that everyone admires and no one uses. Design systems break at the handoff. A Figma library that only designers open is not a system. It is an archive. The gap between design and engineering is about trust and infrastructure. Tools only show when it has closed.</p></div>
-            <div class="part"><h3 class="k">The response</h3><p>Build the whole chain across the gap. At ThoughtSpot, that was a component library in Storybook, the engineering tools around it, and a documentation portal feature teams adopted as their primary reference, each piece built around how engineers already work.</p></div>
+            <div class="part"><h3 class="k">The failure</h3><p>A design system everyone admires and no one uses, because it lives in design and never reaches engineering. Governance fails the same way, the moment it is felt as oversight: a gate that slows teams down without adding value.</p></div>
+            <div class="part"><h3 class="k">The response</h3><p>Build the whole chain across the gap, and make it worth using. At ThoughtSpot, that was a component library in Storybook, the engineering tools around it, and a documentation portal feature teams adopted as their primary reference. A rhythm held it up, not a gate: shared roadmaps, recurring forums, office hours. None of it needed authority to work.</p></div>
             <div class="figure"><div class="media" data-image="slide-23-design-to-code"><span class="ph">Design-to-code &middot; The bridge: Figma library, tokens, CSS handoff, Storybook and docs portal across the design and engineering gap.</span></div></div>
-            <div class="part outcome"><h3 class="k">The outcome</h3><p>Adoption, not availability: engineering used the system by choice, because it was built into engineering's own workflow.</p></div>
+            <div class="part outcome"><h3 class="k">The outcome</h3><p>Adoption, not availability. Engineering used the system by choice, because it was built into their own workflow. A system that earns its use never has to be enforced, and that is the leadership model under this whole page.</p></div>
           </div>
         </div>
       </section>
 
       <section class="section" id="team-operations">
         <div class="wrap section-grid">
-          <div class="label-col"><span class="eyebrow sec-num">04</span><h2>Team Operations</h2><a class="next-link" href="#design-governance">Next: Design Governance &darr;</a></div>
+          <div class="label-col"><span class="eyebrow sec-num">04</span><h2>Team Operations</h2><a class="next-link" href="#delivery-framework">Next: Delivery Framework &darr;</a></div>
           <div class="prose fro">
             <div class="part"><h3 class="k">The failure</h3><p>A team that delivers in pieces because it was never built to deliver as one. Building the team is a design decision, and when it is left unmade, the work fragments along the same lines the org chart does.</p></div>
-            <div class="part"><h3 class="k">The response</h3><p>Design the team with the same care as the product, and fit the model to the moment. At Apple / Claris, that was an end-to-end function with clear ownership at every stage, from research through QA and explicit downstream accountability, built over eight years. At ThoughtSpot, it was the opposite shape: a smaller specialist team embedded in a distributed organization, with five clearly scoped responsibilities: brand and experience standards, the design and handoff workflow, the toolkits, the cross-team delivery chain, and the documentation. A connective layer between the teams that already existed.</p></div>
-            <div class="figure"><div class="media" data-image="slide-11-team-responsibilities"><span class="ph">Team operations &middot; Two team shapes side by side: the Claris end-to-end loop and the ThoughtSpot connective layer.</span></div></div>
-            <div class="part outcome"><h3 class="k">The outcome</h3><p>Two organizations, two structures, the same result: a team that stayed consistent across complexity. Both models answer one question in different ways, and the right answer depends on the organization, the stage of the product, and the kind of leadership the moment is asking for. Reading the moment correctly is the skill.</p></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="design-governance">
-        <div class="wrap section-grid">
-          <div class="label-col"><span class="eyebrow sec-num">05</span><h2>Design Governance</h2><a class="next-link" href="#delivery-framework">Next: Delivery Framework &darr;</a></div>
-          <div class="prose fro">
-            <div class="part"><h3 class="k">The failure</h3><p>Quality treated as a talent problem when the cause is structural. Governance fails the moment it is felt as oversight, a gate that slows teams down without adding value.</p></div>
-            <div class="part"><h3 class="k">The response</h3><p>Build governance that teams reach for because it makes their own work easier, useful before it is authoritative. At ThoughtSpot, that meant mechanisms that ran on usefulness instead of mandate: shared roadmaps to set direction, recurring forums to build visibility, office hours to keep trust alive. None of them needed authority to function. They needed to be worth using.</p></div>
-            <div class="figure"><div class="media" data-image="slide-18-platform-team-triangle"><span class="ph">Design governance &middot; A rhythm, not a gate: roadmap, show and tell, docs releases, office hours, newsletter.</span></div></div>
-            <div class="part outcome"><h3 class="k">The outcome</h3><p>A system that earns its use, which means it does not have to be enforced. That is the leadership model under everything on this page: trust is built by helping people do their job better.</p></div>
+            <div class="part"><h3 class="k">The response</h3><p>Design the team with the same care as the product, and fit its shape to the moment. At Apple / Claris, six products were rebuilt at once, so one end-to-end team owned every stage, from research through design QA. At Workiva, the opposite shape: designers embedded across 10+ agile teams, each leading a scrum triad with product and engineering, held together by the UX Project Sizing Framework I authored, one shared planning language so every squad scopes work the same way.</p></div>
+            <div class="figure"><div class="media" data-image="slide-11-team-responsibilities"><span class="ph">Team operations &middot; Two team shapes side by side: the Claris end-to-end loop and the Workiva team embedded across squads.</span></div></div>
+            <div class="part outcome"><h3 class="k">The outcome</h3><p>Two opposite shapes, one result: a team that delivers as one. At Workiva, that meant 16 features shipped to production in one year and about 20 more to early access and beta. The right shape depends on the organization and the stage of the product. Reading the moment is the skill.</p></div>
           </div>
         </div>
       </section>
 
       <section class="section" id="delivery-framework">
         <div class="wrap section-grid">
-          <div class="label-col"><span class="eyebrow sec-num">06</span><h2>Delivery Framework</h2><a class="next-link" href="#main">Back to top &uarr;</a></div>
+          <div class="label-col"><span class="eyebrow sec-num">05</span><h2>Delivery Framework</h2><a class="next-link" href="#main">Back to top &uarr;</a></div>
           <div class="prose fro">
             <div class="part"><h3 class="k">The failure</h3><p>Upstream thinking that never reliably reaches downstream execution. Strategy that never ships is only a plan.</p></div>
-            <div class="part"><h3 class="k">The response</h3><p>A mechanism that turns design decisions into shipped product consistently, across teams and over time, in three layers. The first is documentation that stays accurate enough to reduce ambiguity at every handoff, from functional models to dimensional specs. The second is architecture: the layout system, navigation model, and workflow patterns that decide how users move through the product, holding no matter which team built which screen. The third is the pipeline itself, a stage-gate model that carries work from systems vision to shipped product without losing intent. Every stage has one clear output and one clear consumer.</p></div>
+            <div class="part"><h3 class="k">The response</h3><p>A mechanism that carries design decisions into shipped product, in three layers: documentation accurate enough to cut ambiguity at every handoff, an architecture of layout, navigation, and workflow patterns that holds no matter which team built the screen, and a stage-gate pipeline where every stage has one clear output and one clear consumer. At Workiva, the same rule shapes how AI agents generate regulated reports: an assembly line, not a chatbot, where each agent has one job and governance is set once and inherited down the line.</p></div>
             <div class="figure"><div class="media" data-image="slide-44-modular-layout"><span class="ph">Delivery framework &middot; One modular layout: navigation tiers, object lists, landing area, contextual panel.</span></div></div>
-            <div class="part outcome"><h3 class="k">The outcome</h3><p>Quality built in along the way rather than inspected at the end, and a closed loop. The principles set the beliefs, systems thinking applies them to the product, the design-to-code chain carries them to engineering, the team and its governance keep them steady, and the delivery framework ships them. One connected system, which is the whole argument of this page.</p></div>
+            <div class="part outcome"><h3 class="k">The outcome</h3><p>Quality built in along the way, not inspected at the end.</p></div>
           </div>
         </div>
       </section>
@@ -145,7 +133,7 @@
         <div class="wrap">
           <div class="eyebrow">Contact</div>
           <h2>Let's talk about <em>what needs building.</em></h2>
-          <p class="body">I want to meet the people working on the same questions: how organizations hold together as the way they build and decide keeps changing. It might become a leadership role, a consulting engagement, or simply a good conversation. If the problem underneath is real, I'd like to hear about it.</p>
+          <p class="body">I want to meet the people working on the same questions: how organizations hold together as the way they build and decide keeps changing. It might become a leadership role, <a href="/consulting/">a consulting engagement</a>, or simply a good conversation. If the problem is real, I'd like to hear about it.</p>
           <div class="hero-cta">
             <a href="mailto:chi999@gmail.com" class="btn btn-dark">Get in touch &#8599;</a>
             <a href="https://www.linkedin.com/in/chsiao" class="btn btn-ghost" target="_blank" rel="noopener">Connect on LinkedIn &#8599;</a>
@@ -164,6 +152,7 @@
             <a href="/work/">Work</a>
             <a href="/practice/">Practice</a>
             <a href="/about/">About</a>
+            <a href="/consulting/">Consulting</a>
             <button class="theme-toggle" aria-label="Dark mode" aria-pressed="false">
               <svg class="icon-moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
               <svg class="icon-sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2"/></svg>
@@ -173,7 +162,7 @@
       </div>
     </footer>
     </div>
-    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js" integrity="sha384-OCi7pis5Dzyb6liFSmJPTTJCogFKCIyxEx0jyPpmpqv3GyDGCIG3AiXjev/vqpGF" crossorigin="anonymous"></script>
     <script src="/js/site.js"></script>
   </body>
 </html>

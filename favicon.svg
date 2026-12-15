@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    rect { fill: #1a1a18; }
+    text { fill: #f8f7f3; }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #ebeef2; }
+      text { fill: #0a1324; }
+    }
+  </style>
+  <rect width="64" height="64" rx="14"/>
+  <text x="32" y="47" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="46" font-weight="600">f</text>
+</svg>
