@@ -243,7 +243,7 @@ h2.eyebrow { font-family: var(--ff-sans); line-height: 1.5; }
 .work-row.right .work-card { grid-column: 2; }
 .work-row.right .media { grid-column: 1; grid-row: 1; }
 .work-card { background: var(--surface); padding: 40px 44px; border: 1px solid var(--border); border-radius: 16px; display: flex; flex-direction: column; }
-.work-card .num { font-family: var(--ff-serif); font-size: 54px; font-weight: 600; line-height: 1; color: var(--ink); margin-bottom: 18px; }
+.work-card .num { font-family: var(--ff-serif); font-size: 52px; font-weight: 600; line-height: 1; color: var(--ink); margin-bottom: 18px; }
 .work-card .co { font-size: 16px; font-weight: 600; letter-spacing: 1px; color: var(--accent); text-transform: uppercase; margin-bottom: 10px; }
 .work-card h3 { font-size: 28px; margin-bottom: 6px; line-height: 1.1; }
 .work-card .deck { margin-bottom: 22px; }
@@ -445,7 +445,7 @@ footer.legal { padding: 28px 0; }
   .side-media, .figure .media { min-height: 240px; }
 
   /* Type */
-  .hero h1, .page-head h1 { font-size: 40px; }
+  .hero h1, .page-head h1, .work-card .num { font-size: 40px; }
   .page-head .standfirst { font-size: 16px; }
   .chapter-title h2 { font-size: 36px; }
   .tl-titleline, .pull p, .spine-note, .prose p.spine-note { font-size: 24px; }
@@ -459,7 +459,7 @@ footer.legal { padding: 28px 0; }
 }
 
 @media (max-width: 480px) {
-  .hero h1, .page-head h1 { font-size: 36px; }
+  .hero h1, .page-head h1, .work-card .num { font-size: 36px; }
   .glance-outcomes { grid-template-columns: 1fr; gap: 16px; }
   .impact-stats { grid-template-columns: repeat(2, 1fr); }
   .case-nav { flex-wrap: wrap; row-gap: 8px; }
