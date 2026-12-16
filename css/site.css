@@ -66,7 +66,7 @@ body {
 h1, h2, h3 { font-family: var(--ff-serif); font-weight: 600; color: var(--ink); letter-spacing: -0.2px; }
 a { color: inherit; text-decoration: none; }
 .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 40px; }
-.nowrap { white-space: nowrap; }
+.nowrap, .name-note a { white-space: nowrap; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; } /* read by screen readers, not shown */
 
 /* Keyboard focus */
@@ -101,7 +101,7 @@ nav.main { display: flex; align-items: center; justify-content: space-between; h
 /* ===== 4 Type roles ===== */
 
 /* Section label: 12px grey small caps */
-.eyebrow, .tl-eyebrow, .next-case .k { font-size: 12px; font-weight: 600; letter-spacing: 2px; color: var(--ink-3); text-transform: uppercase; }
+.eyebrow, .tl-eyebrow, .next-case .k, .spine-label { font-size: 12px; font-weight: 600; letter-spacing: 2px; color: var(--ink-3); text-transform: uppercase; }
 h2.eyebrow { font-family: var(--ff-sans); line-height: 1.5; }
 
 /* Content subtitle: 13px accent small caps, one style site-wide */
@@ -109,9 +109,10 @@ h2.eyebrow { font-family: var(--ff-sans); line-height: 1.5; }
   font-family: var(--ff-sans); font-size: 13px; font-weight: 600;
   letter-spacing: 1px; line-height: 1.5; text-transform: uppercase; color: var(--accent);
 }
+.fro .part .k, .cards-2 .k, .notable-item .co, .work-card .label { margin-bottom: 8px; }
 
 /* Reading text: 16px */
-.work-card p, .practice-preview .body, .prose p, .entry .body p, .outcome-table dd, .contact-cta .body, .principle p { font-size: 16px; }
+.work-card p, .practice-preview .body, .prose p, .entry .body p, .outcome-table dd, .contact-cta .body, .principle p, .glance-facts dd { font-size: 16px; }
 /* Subsections (small columns and cards with their own heading) read one step down */
 .impact-col p, .pillar p, .entry .body .notable-item p, .cards-2 p { font-size: 14px; }
 
@@ -169,7 +170,7 @@ h2.eyebrow { font-family: var(--ff-sans); line-height: 1.5; }
 
 /* ===== 7 Layout ===== */
 
-.section { padding: 56px 0; border-top: 1px solid var(--border); }
+.section, .next-case { padding: 56px 0; border-top: 1px solid var(--border); }
 .section.flush { border-top: 0; }
 /* A label column beside the content */
 .section-grid { display: grid; grid-template-columns: var(--label-col) 1fr; gap: 56px; }
@@ -205,7 +206,6 @@ h2.eyebrow { font-family: var(--ff-sans); line-height: 1.5; }
 
 /* Built at: company names with the start year beneath, divided by hairlines */
 .spine { border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); margin-top: 64px; padding: 30px 0; display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 12px 36px; }
-.spine-label { font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--ink-3); }
 .spine-list { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; }
 .spine-list li { padding: 0 28px; border-left: 1px solid var(--border); }
 .spine-list li:first-child { border-left: 0; padding-left: 0; }
@@ -213,7 +213,6 @@ h2.eyebrow { font-family: var(--ff-sans); line-height: 1.5; }
 .spine-list .y { display: block; margin-top: 4px; font-size: 12px; letter-spacing: 1px; color: var(--ink-3); }
 /* Home: one line on the name, under the Built at strip */
 .name-note { margin-top: 18px; text-align: center; font-size: 14px; color: var(--ink-3); }
-.name-note a { white-space: nowrap; }
 
 /* What I do */
 .impact { padding-top: 40px; }
@@ -245,9 +244,8 @@ h2.eyebrow { font-family: var(--ff-sans); line-height: 1.5; }
 .work-card { background: var(--surface); padding: 40px 44px; border: 1px solid var(--border); border-radius: 16px; display: flex; flex-direction: column; }
 .work-card .num { font-family: var(--ff-serif); font-size: 52px; font-weight: 600; line-height: 1; color: var(--ink); margin-bottom: 18px; }
 .work-card .co { font-size: 16px; font-weight: 600; letter-spacing: 1px; color: var(--accent); text-transform: uppercase; margin-bottom: 10px; }
-.work-card h3 { font-size: 28px; margin-bottom: 6px; line-height: 1.1; }
+.work-card h3 { font-size: 32px; margin-bottom: 6px; line-height: 1.1; }
 .work-card .deck { margin-bottom: 22px; }
-.work-card .label { margin-bottom: 8px; }
 .work-card p { flex-grow: 1; }
 .work-card .link-pill { margin-top: 22px; }
 
@@ -309,15 +307,12 @@ h2.eyebrow { font-family: var(--ff-sans); line-height: 1.5; }
 /* AI in the Work and Global Experience cards */
 .cards-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px 48px; margin-top: 32px; max-width: 980px; }
 .cards-2.cards-3 { grid-template-columns: repeat(3, 1fr); gap: 32px; max-width: none; }
-.cards-2 .k { margin-bottom: 8px; }
-.cards-2 h3 { font-size: 20px; line-height: 1.1; margin-bottom: 8px; }
+.cards-2 h3, .notable-item h3 { font-size: 20px; line-height: 1.1; margin-bottom: 8px; }
 
 /* Notable projects */
 .entry.notable-entry { grid-template-columns: var(--label-col) 1fr; }
 .notable-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
 .entry.notable-entry .notable-grid { margin-top: 32px; }
-.notable-item .co { margin-bottom: 8px; }
-.notable-item h3 { font-size: 20px; margin-bottom: 8px; line-height: 1.1; }
 
 
 /* ===== 11 Case studies ===== */
@@ -327,18 +322,16 @@ h2.eyebrow { font-family: var(--ff-sans); line-height: 1.5; }
 .case-nav .back-link { margin-bottom: 0; }
 .case-step { display: flex; align-items: center; gap: 12px; }
 .case-step .next-link { display: inline-block; line-height: 24px; min-height: 24px; white-space: nowrap; }
-.case-step .company { color: var(--accent); }
+.case-step .company, .page-head h1 .company { color: var(--accent); }
 .case-step .sep { font-size: 13px; color: var(--ink-3); }
 
 /* Title leads with the company name */
-.page-head h1 .company { color: var(--accent); }
 .page-head h1 .sep { color: var(--ink-3); font-weight: 400; margin: 0 0.12em; }
 
 /* At a glance: the 30-second version under the intro, edge to edge */
 .glance { display: grid; grid-template-columns: 1fr 1.3fr; gap: 40px; margin-top: 36px; padding: 24px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
 .glance-facts div { display: grid; grid-template-columns: 64px 1fr; gap: 12px; padding: 4px 0; }
 .glance-facts dt { font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--ink-3); padding-top: 3px; }
-.glance-facts dd { font-size: 16px; }
 .glance-outcomes { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .glance-outcomes .n { display: block; font-family: var(--ff-serif); font-size: 28px; font-weight: 600; line-height: 1.1; color: var(--accent); }
 .glance-outcomes .l { display: block; margin-top: 6px; font-size: 13px; line-height: 1.5; color: var(--ink-3); }
@@ -355,7 +348,6 @@ h2.eyebrow { font-family: var(--ff-sans); line-height: 1.5; }
 .later-beat { margin-top: 32px; max-width: var(--readw); font-size: 16px; color: var(--ink-3); }
 
 /* Next case study */
-.next-case { padding: 56px 0; border-top: 1px solid var(--border); }
 .next-case .t { display: inline-block; font-family: var(--ff-serif); font-size: 20px; font-weight: 600; color: var(--ink); line-height: 1.3; margin-top: 8px; text-decoration: underline; text-decoration-color: var(--border-2); text-underline-offset: 4px; transition: color 0.2s ease, text-decoration-color 0.2s ease; }
 .next-case .t:hover { color: var(--accent); text-decoration-color: var(--accent); }
 .next-case .arrow { display: inline-block; color: var(--accent); transition: transform 0.2s ease; }
@@ -369,7 +361,6 @@ h2.eyebrow { font-family: var(--ff-sans); line-height: 1.5; }
 .toc a { min-height: 24px; display: inline-flex; align-items: center; }
 /* Failure, response, outcome */
 .fro { display: grid; gap: 28px; }
-.fro .part .k { margin-bottom: 8px; }
 /* One quiet link from a principle to an essay */
 .principle .principle-note { margin-top: 12px; font-size: 14px; color: var(--ink-3); }
 
@@ -419,23 +410,20 @@ footer.legal { padding: 28px 0; }
 
   /* One column */
   .hero-cols, .split { grid-template-columns: 1fr; gap: 32px; }
-  .pillars-grid, .impact-cols, .principles, .cards-2, .cards-2.cards-3, .figure-pair { grid-template-columns: 1fr; }
-  .work-row, .work-row.right { grid-template-columns: 1fr; }
+  .pillars-grid, .impact-cols, .principles, .cards-2, .cards-2.cards-3, .figure-pair, .work-row, .work-row.right { grid-template-columns: 1fr; }
   .work-row .work-card, .work-row.right .work-card { grid-column: 1; grid-row: 1; }
   .work-row .media, .work-row.right .media { grid-column: 1; grid-row: 2; }
-  .notable-grid { grid-template-columns: 1fr; gap: 24px; }
+  .notable-grid, .glance { grid-template-columns: 1fr; gap: 24px; }
   .section-grid { grid-template-columns: 1fr; gap: 20px; }
   .section-grid > .label-col .eyebrow, .section-grid > .label-col h2 { position: static; }
   .section-grid > .label-col:empty { display: none; }
   .entry, .entry.notable-entry { grid-template-columns: 1fr; gap: 20px; padding: 40px 0; }
   .outcome-table .row { grid-template-columns: 1fr; gap: 6px; }
-  .glance { grid-template-columns: 1fr; gap: 24px; }
   .impact-stats { grid-template-columns: repeat(3, 1fr); gap: 24px 14px; }
   .spine-list { display: grid; grid-template-columns: repeat(3, auto); gap: 18px 0; }
   .spine-list li, .spine-list li:first-child { padding: 0 18px; }
   .spine-list li:nth-child(3n + 1) { border-left: 0; }
-  .work-head { flex-direction: column; align-items: flex-start; }
-  .legal-row { flex-direction: column; align-items: flex-start; }
+  .work-head, .legal-row { flex-direction: column; align-items: flex-start; }
 
   /* Spacing */
   .page-head { padding-bottom: 40px; }
