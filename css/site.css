@@ -261,7 +261,7 @@ h2.eyebrow { font-family: var(--ff-sans); line-height: 1.5; }
 
 /* Career timeline: equal-width stations with the text above the line; a vertical list on phones */
 .tl-eyebrow { margin-bottom: 6px; }
-.tl-titleline { font-size: 28px; margin-bottom: 40px; }
+.tl-titleline { font-size: 32px; margin-bottom: 40px; }
 .tl-h { position: relative; }
 .tl-h .line { position: absolute; left: 5px; right: 0; bottom: 5px; height: 1px; background: var(--border); z-index: 0; }
 .tl-stations { display: grid; grid-template-columns: repeat(6, 1fr); position: relative; z-index: 1; }
