@@ -94,7 +94,7 @@ nav.main { display: flex; align-items: center; justify-content: space-between; h
 .theme-toggle svg, .menu-toggle svg { display: block; }
 .theme-toggle { padding: 5px; } /* 14px icon centered in a 24px target */
 .menu-toggle { display: none; padding: 4px; }
-.wordmark:hover, .nav-links a:hover, .theme-toggle:hover, .menu-toggle:hover { color: var(--accent); }
+.wordmark:hover, .nav-links a:hover, .theme-toggle:hover, .menu-toggle:hover, .legal-row .links a:hover { color: var(--accent); }
 [data-theme="light"] .icon-sun, [data-theme="dark"] .icon-moon { display: none; }
 
 
@@ -143,7 +143,7 @@ h2.eyebrow { font-family: var(--ff-sans); line-height: 1.5; }
 
 /* Standalone text link */
 .toc a, .next-link, .back-link { font-size: 13px; font-weight: 500; letter-spacing: 0.2px; color: var(--ink-3); text-decoration: underline; text-decoration-color: var(--border-2); text-underline-offset: 4px; transition: color 0.2s ease, text-decoration-color 0.2s ease; }
-.toc a:hover, .next-link:hover, .back-link:hover { color: var(--accent); text-decoration-color: var(--accent); }
+.toc a:hover, .next-link:hover, .back-link:hover, .next-case .t:hover, .contact-cta .body a:hover, .contact-cta .body a:focus-visible { color: var(--accent); text-decoration-color: var(--accent); }
 .back-link { display: inline-block; line-height: 24px; margin-bottom: 28px; }
 
 /* Inline text link */
@@ -247,7 +247,7 @@ h2.eyebrow { font-family: var(--ff-sans); line-height: 1.5; }
 .work-card h3 { font-size: 32px; margin-bottom: 6px; line-height: 1.1; }
 .work-card .deck { margin-bottom: 22px; }
 .work-card p { flex-grow: 1; }
-.work-card .link-pill { margin-top: 22px; }
+.work-card .link-pill, .entry .body .link-pill { margin-top: 22px; }
 
 /* Practice preview */
 .practice-preview { padding: 88px 0; }
@@ -300,7 +300,6 @@ h2.eyebrow { font-family: var(--ff-sans); line-height: 1.5; }
 .entry .meta .scope + .role { margin-top: 4px; color: var(--ink-3); }
 .entry .meta .yrs { font-size: 12px; font-weight: 600; letter-spacing: 1px; color: var(--ink-3); margin-top: 4px; }
 .entry .body p.kicker { font-weight: 600; color: var(--ink); margin-bottom: 10px; }
-.entry .body .link-pill { margin-top: 22px; }
 .entry .media { min-height: 240px; }
 .link-pill.ai-story { margin-top: 32px; } /* AI in the Work: into the Workiva AI chapter */
 
@@ -349,7 +348,6 @@ h2.eyebrow { font-family: var(--ff-sans); line-height: 1.5; }
 
 /* Next case study */
 .next-case .t { display: inline-block; font-family: var(--ff-serif); font-size: 20px; font-weight: 600; color: var(--ink); line-height: 1.3; margin-top: 8px; text-decoration: underline; text-decoration-color: var(--border-2); text-underline-offset: 4px; transition: color 0.2s ease, text-decoration-color 0.2s ease; }
-.next-case .t:hover { color: var(--accent); text-decoration-color: var(--accent); }
 .next-case .arrow { display: inline-block; color: var(--accent); transition: transform 0.2s ease; }
 .next-case .t:hover .arrow { transform: translateX(4px); }
 .next-case .back-link { display: block; width: fit-content; margin: 20px 0 0; }
@@ -382,7 +380,6 @@ h2.eyebrow { font-family: var(--ff-sans); line-height: 1.5; }
 .contact-cta h2 { font-size: 40px; line-height: 1.3; margin-top: 10px; max-width: 760px; }
 .contact-cta .body { margin: 18px 0 28px; max-width: var(--readw); }
 .contact-cta .body a { text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 3px; transition: color 0.2s ease, text-decoration-color 0.2s ease; }
-.contact-cta .body a:hover, .contact-cta .body a:focus-visible { color: var(--accent); text-decoration-color: var(--accent); }
 
 
 /* ===== 15 Footer ===== */
@@ -391,7 +388,6 @@ footer.legal { padding: 28px 0; }
 .legal-row { display: flex; justify-content: space-between; align-items: center; gap: 16px; border-top: 1px solid var(--border); padding-top: 22px; font-size: 12px; color: var(--ink-3); }
 .legal-row .links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
 .legal-row .links a { line-height: 24px; transition: color 0.2s ease; } /* 24px target */
-.legal-row .links a:hover { color: var(--accent); }
 
 
 /* ===== 16 Breakpoints ===== */
