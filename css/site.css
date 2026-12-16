@@ -104,9 +104,9 @@ nav.main { display: flex; align-items: center; justify-content: space-between; h
 .eyebrow, .tl-eyebrow, .next-case .k, .spine-label { font-size: 12px; font-weight: 600; letter-spacing: 2px; color: var(--ink-3); text-transform: uppercase; }
 h2.eyebrow { font-family: var(--ff-sans); line-height: 1.5; }
 
-/* Content subtitle: 13px accent small caps, one style site-wide */
+/* Content subtitle: 14px accent small caps, one style site-wide */
 .prose h3, .fro .part .k, .cards-2 .k, .notable-item .co, .impact-col h3, .work-card .label, .outcome-table dt {
-  font-family: var(--ff-sans); font-size: 13px; font-weight: 600;
+  font-family: var(--ff-sans); font-size: 14px; font-weight: 600;
   letter-spacing: 1px; line-height: 1.5; text-transform: uppercase; color: var(--accent);
 }
 .fro .part .k, .cards-2 .k, .notable-item .co, .work-card .label { margin-bottom: 8px; }
@@ -142,7 +142,7 @@ h2.eyebrow { font-family: var(--ff-sans); line-height: 1.5; }
 .hero-cta { display: flex; gap: 14px; flex-wrap: wrap; }
 
 /* Standalone text link */
-.toc a, .next-link, .back-link { font-size: 13px; font-weight: 500; letter-spacing: 0.2px; color: var(--ink-3); text-decoration: underline; text-decoration-color: var(--border-2); text-underline-offset: 4px; transition: color 0.2s ease, text-decoration-color 0.2s ease; }
+.toc a, .next-link, .back-link { font-size: 14px; font-weight: 500; letter-spacing: 0.2px; color: var(--ink-3); text-decoration: underline; text-decoration-color: var(--border-2); text-underline-offset: 4px; transition: color 0.2s ease, text-decoration-color 0.2s ease; }
 .toc a:hover, .next-link:hover, .back-link:hover, .next-case .t:hover, .contact-cta .body a:hover, .contact-cta .body a:focus-visible { color: var(--accent); text-decoration-color: var(--accent); }
 .back-link { display: inline-block; line-height: 24px; margin-bottom: 28px; }
 
@@ -295,7 +295,7 @@ h2.eyebrow { font-family: var(--ff-sans); line-height: 1.5; }
 .entries { display: flex; flex-direction: column; }
 .entry { display: grid; grid-template-columns: var(--label-col) 1fr 33.6%; gap: 40px 56px; padding: 48px 0; border-top: 1px solid var(--border); align-items: start; }
 .entry .meta .co, .label-col.meta .co { position: static; margin: 0; font-family: var(--ff-serif); font-size: 28px; font-weight: 600; letter-spacing: -0.2px; color: var(--ink); line-height: 1.1; }
-.entry .meta .role, .label-col.meta .role { font-size: 13px; margin-top: 8px; }
+.entry .meta .role, .label-col.meta .role { font-size: 14px; margin-top: 8px; }
 .entry .meta .scope { font-size: 14px; font-weight: 600; line-height: 1.5; color: var(--ink); margin-top: 10px; }
 .entry .meta .scope + .role { margin-top: 4px; color: var(--ink-3); }
 .entry .meta .yrs { font-size: 12px; font-weight: 600; letter-spacing: 1px; color: var(--ink-3); margin-top: 4px; }
@@ -322,7 +322,7 @@ h2.eyebrow { font-family: var(--ff-sans); line-height: 1.5; }
 .case-step { display: flex; align-items: center; gap: 12px; }
 .case-step .next-link { display: inline-block; line-height: 24px; min-height: 24px; white-space: nowrap; }
 .case-step .company, .page-head h1 .company { color: var(--accent); }
-.case-step .sep { font-size: 13px; color: var(--ink-3); }
+.case-step .sep { font-size: 14px; color: var(--ink-3); }
 
 /* Title leads with the company name */
 .page-head h1 .sep { color: var(--ink-3); font-weight: 400; margin: 0 0.12em; }
@@ -333,7 +333,7 @@ h2.eyebrow { font-family: var(--ff-sans); line-height: 1.5; }
 .glance-facts dt { font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--ink-3); padding-top: 3px; }
 .glance-outcomes { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .glance-outcomes .n { display: block; font-family: var(--ff-serif); font-size: 28px; font-weight: 600; line-height: 1.1; color: var(--accent); }
-.glance-outcomes .l { display: block; margin-top: 6px; font-size: 13px; line-height: 1.5; color: var(--ink-3); }
+.glance-outcomes .l { display: block; margin-top: 6px; font-size: 14px; line-height: 1.5; color: var(--ink-3); }
 
 .chapter-title { padding: 40px 0 8px; }
 .chapter-title .eyebrow { display: block; margin-bottom: 10px; }
